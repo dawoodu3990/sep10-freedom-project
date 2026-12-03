@@ -1,7 +1,6 @@
 # Entry 2
 ##### 11/3/26
 
-# Freedom Project Blog Entry 2
 
 ## Existing Technology: Software and Hardware
 
