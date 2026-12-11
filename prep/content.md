@@ -80,11 +80,32 @@ The topic I chose for my year-long Freedom Project is Space and the Universe. I 
 VIRTUAL REALITY SPACE ROOM
 A room that you can enters and activates zero gravity inside the room. you will wear a virtual reality headset, which allows them to feel as if they are already in space and it is allowed to visit various planets and experience the gravitational effects of each planet since the room is capable of changing the level of gravity depending on the planets.
 
+- Experience zero gravity.
+- Visit different planets.
+- Experience the gravity of different planets.
+- Wear a virtual reality headset.
+  
 SUPER TELESCOPE
 A telescope that allows you to view anything in space. It would have high resolutions for viewing the planets, stars, and galaxies in space. It is affordable and within budget. 
+
+- High-resolution viewing.
+- View planets and stars.
+- Explore distant galaxies.
+- Affordable technology.
 
 TIME TRAVELING PORTAL
 This is a futuristic portal that would allow one to get to any planet within minutes. One would be allowed to select any planet they want and travel to it immediately without spending much time in a spacecraft.
 
+- Travel to any planet within minutes.
+- Select any planet you want.
+- Travel without spending much time.
+- Visit different planets easily.
+
+  
 SPACESHIP HOTEL
 An area set up on the Moon to have people spend some time in a space hotel. About 1000 people would get to the space hotel with a large and very safe spacecraft thats very fast and you could stay for sometime.
+
+- Located on the Moon.
+- Have about 1000 people stay there.
+- Travel using a large spacecraft.
+- Stay in space for some time.
